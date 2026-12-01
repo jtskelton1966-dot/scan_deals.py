@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24",
+  "generated_at": "2026-12-01",
   "routes": [
     {
       "origin": "YVR",
@@ -8,66 +8,66 @@
       "alert_below": 180,
       "dates": [
         {
-          "date": "2026-12-01",
-          "price": 241,
-          "price_level": "typical",
-          "airline": "WestJet",
-          "is_deal": false
-        },
-        {
           "date": "2026-12-08",
-          "price": 171,
+          "price": 162,
           "price_level": "low",
           "airline": "WestJet",
           "is_deal": true
         },
         {
           "date": "2026-12-15",
-          "price": 171,
+          "price": 166,
           "price_level": "low",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2026-12-22",
-          "price": 198,
-          "price_level": "typical",
-          "airline": "Alaska",
-          "is_deal": false
-        },
-        {
-          "date": "2026-12-29",
-          "price": 274,
+          "price": 312,
           "price_level": "typical",
           "airline": "United",
           "is_deal": false
         },
         {
-          "date": "2027-01-05",
-          "price": 171,
+          "date": "2026-12-29",
+          "price": 335,
           "price_level": "typical",
+          "airline": "Air Canada",
+          "is_deal": false
+        },
+        {
+          "date": "2027-01-05",
+          "price": 238,
+          "price_level": "high",
           "airline": "WestJet",
-          "is_deal": true
+          "is_deal": false
         },
         {
           "date": "2027-01-12",
-          "price": 171,
+          "price": 166,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-19",
-          "price": 171,
+          "price": 179,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": true
         },
         {
           "date": "2027-01-26",
-          "price": 171,
+          "price": 166,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
+          "is_deal": true
+        },
+        {
+          "date": "2027-02-02",
+          "price": 166,
+          "price_level": "typical",
+          "airline": "Air Canada",
           "is_deal": true
         }
       ]
@@ -79,24 +79,17 @@
       "alert_below": 280,
       "dates": [
         {
-          "date": "2026-12-01",
-          "price": 278,
-          "price_level": "typical",
-          "airline": "Delta",
-          "is_deal": true
-        },
-        {
           "date": "2026-12-08",
-          "price": 225,
+          "price": 233,
           "price_level": "low",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2026-12-15",
-          "price": 257,
+          "price": 233,
           "price_level": "low",
-          "airline": "Alaska",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
@@ -108,37 +101,44 @@
         },
         {
           "date": "2026-12-29",
-          "price": 377,
+          "price": 393,
           "price_level": "typical",
           "airline": "United",
           "is_deal": false
         },
         {
           "date": "2027-01-05",
-          "price": 238,
+          "price": 358,
           "price_level": "typical",
-          "airline": "Delta",
-          "is_deal": true
+          "airline": "United",
+          "is_deal": false
         },
         {
           "date": "2027-01-12",
-          "price": 225,
+          "price": 233,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-19",
-          "price": 225,
+          "price": 233,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": true
         },
         {
           "date": "2027-01-26",
-          "price": 225,
+          "price": 233,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
+          "is_deal": true
+        },
+        {
+          "date": "2027-02-02",
+          "price": 233,
+          "price_level": "typical",
+          "airline": "Air Canada",
           "is_deal": true
         }
       ]
@@ -150,66 +150,66 @@
       "alert_below": 350,
       "dates": [
         {
-          "date": "2026-12-01",
-          "price": 308,
-          "price_level": "low",
-          "airline": "Delta",
-          "is_deal": true
-        },
-        {
           "date": "2026-12-08",
-          "price": 251,
+          "price": 255,
           "price_level": "low",
           "airline": "WestJet",
           "is_deal": true
         },
         {
           "date": "2026-12-15",
-          "price": 251,
+          "price": 255,
           "price_level": "low",
-          "airline": "Delta",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2026-12-22",
-          "price": 441,
+          "price": 423,
           "price_level": "typical",
-          "airline": "Air Canada",
+          "airline": "United",
           "is_deal": false
         },
         {
           "date": "2026-12-29",
-          "price": 274,
-          "price_level": "low",
-          "airline": "WestJet",
+          "price": 306,
+          "price_level": "typical",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-05",
-          "price": 331,
+          "price": 314,
           "price_level": "typical",
           "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-12",
-          "price": 251,
+          "price": 255,
           "price_level": "typical",
-          "airline": "Delta",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-19",
-          "price": 251,
+          "price": 255,
           "price_level": "typical",
-          "airline": "Delta",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-26",
-          "price": 251,
+          "price": 255,
           "price_level": "typical",
-          "airline": "Delta",
+          "airline": "Air Canada",
+          "is_deal": true
+        },
+        {
+          "date": "2027-02-02",
+          "price": 255,
+          "price_level": "typical",
+          "airline": "Air Canada",
           "is_deal": true
         }
       ]
@@ -221,64 +221,64 @@
       "alert_below": 200,
       "dates": [
         {
-          "date": "2026-12-01",
-          "price": 451,
+          "date": "2026-12-08",
+          "price": 383,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": false
         },
         {
-          "date": "2026-12-08",
-          "price": 229,
-          "price_level": "low",
-          "airline": "WestJet",
-          "is_deal": true
-        },
-        {
           "date": "2026-12-15",
-          "price": 229,
-          "price_level": "low",
-          "airline": "WestJet",
-          "is_deal": true
+          "price": 356,
+          "price_level": "typical",
+          "airline": "Air Canada",
+          "is_deal": false
         },
         {
           "date": "2026-12-22",
-          "price": 435,
+          "price": 466,
           "price_level": "typical",
-          "airline": "Alaska",
+          "airline": "Air Canada",
           "is_deal": false
         },
         {
           "date": "2026-12-29",
-          "price": 434,
+          "price": 424,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": false
         },
         {
           "date": "2027-01-05",
-          "price": 229,
+          "price": 260,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": false
         },
         {
           "date": "2027-01-12",
-          "price": 229,
+          "price": 217,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": false
         },
         {
           "date": "2027-01-19",
-          "price": 229,
+          "price": 217,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": false
         },
         {
           "date": "2027-01-26",
-          "price": 229,
+          "price": 217,
+          "price_level": "typical",
+          "airline": "WestJet",
+          "is_deal": false
+        },
+        {
+          "date": "2027-02-02",
+          "price": 217,
           "price_level": "typical",
           "airline": "WestJet",
           "is_deal": false
@@ -292,66 +292,66 @@
       "alert_below": 300,
       "dates": [
         {
-          "date": "2026-12-01",
-          "price": 456,
+          "date": "2026-12-08",
+          "price": 384,
+          "price_level": "typical",
+          "airline": "WestJet",
+          "is_deal": false
+        },
+        {
+          "date": "2026-12-15",
+          "price": 383,
           "price_level": "typical",
           "airline": "Air Canada",
           "is_deal": false
         },
         {
-          "date": "2026-12-08",
-          "price": 258,
-          "price_level": "low",
-          "airline": "WestJet",
-          "is_deal": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 295,
-          "price_level": "low",
-          "airline": "Alaska",
-          "is_deal": true
-        },
-        {
           "date": "2026-12-22",
-          "price": 956,
-          "price_level": "high",
-          "airline": "Alaska",
+          "price": 766,
+          "price_level": "typical",
+          "airline": "Air Canada",
           "is_deal": false
         },
         {
           "date": "2026-12-29",
-          "price": 511,
+          "price": 474,
           "price_level": "typical",
           "airline": "Air Canada",
           "is_deal": false
         },
         {
           "date": "2027-01-05",
-          "price": 325,
+          "price": 437,
           "price_level": "typical",
-          "airline": "Alaska",
+          "airline": "Air Canada",
           "is_deal": false
         },
         {
           "date": "2027-01-12",
-          "price": 297,
+          "price": 302,
+          "price_level": "typical",
+          "airline": "Air Canada",
+          "is_deal": false
+        },
+        {
+          "date": "2027-01-19",
+          "price": 275,
           "price_level": "typical",
           "airline": "Air Canada",
           "is_deal": true
         },
         {
-          "date": "2027-01-19",
-          "price": 271,
+          "date": "2027-01-26",
+          "price": 275,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
-          "date": "2027-01-26",
-          "price": 271,
-          "price_level": "typical",
-          "airline": "WestJet",
+          "date": "2027-02-02",
+          "price": 275,
+          "price_level": "low",
+          "airline": "Air Canada",
           "is_deal": true
         }
       ]
@@ -363,66 +363,66 @@
       "alert_below": 370,
       "dates": [
         {
-          "date": "2026-12-01",
-          "price": 476,
+          "date": "2026-12-08",
+          "price": 433,
+          "price_level": "typical",
+          "airline": "WestJet",
+          "is_deal": false
+        },
+        {
+          "date": "2026-12-15",
+          "price": 392,
           "price_level": "typical",
           "airline": "Air Canada",
           "is_deal": false
         },
         {
-          "date": "2026-12-08",
-          "price": 285,
-          "price_level": "low",
-          "airline": "WestJet",
-          "is_deal": true
-        },
-        {
-          "date": "2026-12-15",
-          "price": 314,
-          "price_level": "low",
-          "airline": "Air Canada",
-          "is_deal": true
-        },
-        {
           "date": "2026-12-22",
-          "price": 671,
+          "price": 797,
           "price_level": "typical",
-          "airline": "Alaska",
+          "airline": "Air Canada",
           "is_deal": false
         },
         {
           "date": "2026-12-29",
-          "price": 314,
-          "price_level": "low",
-          "airline": "WestJet",
-          "is_deal": true
+          "price": 467,
+          "price_level": "typical",
+          "airline": "Air Canada",
+          "is_deal": false
         },
         {
           "date": "2027-01-05",
-          "price": 285,
+          "price": 383,
           "price_level": "typical",
-          "airline": "WestJet",
-          "is_deal": true
+          "airline": "Air Canada",
+          "is_deal": false
         },
         {
           "date": "2027-01-12",
-          "price": 314,
+          "price": 290,
           "price_level": "typical",
           "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-19",
-          "price": 285,
+          "price": 290,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
           "is_deal": true
         },
         {
           "date": "2027-01-26",
-          "price": 285,
+          "price": 290,
           "price_level": "typical",
-          "airline": "WestJet",
+          "airline": "Air Canada",
+          "is_deal": true
+        },
+        {
+          "date": "2027-02-02",
+          "price": 290,
+          "price_level": "typical",
+          "airline": "Air Canada",
           "is_deal": true
         }
       ]
